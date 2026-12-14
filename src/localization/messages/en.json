@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "bots": "My Bots", "catalog": "Catalog", "orders": "Orders",
+    "promotions": "Promotions", "templates": "Templates",
+    "analytics": "Analytics", "settings": "Settings",
+    "help": "Help", "login": "Login", "register": "Register",
+    "logout": "Logout"
+  },
+  "bot": {
+    "status": { "draft": "Draft", "ready_for_testing": "Ready for local testing", "archived": "Archived" },
+    "new": "New Bot", "name": "Bot name", "description": "Description",
+    "language": "Default language", "currency": "Currency"
+  },
+  "order": {
+    "status": {
+      "new": "New", "confirmed": "Confirmed", "preparing": "Preparing",
+      "ready": "Ready", "out_for_delivery": "Out for delivery",
+      "completed": "Completed", "cancelled": "Cancelled"
+    },
+    "total": "Total", "subtotal": "Subtotal", "discount": "Discount",
+    "delivery": "Delivery", "create": "Create order"
+  },
+  "common": {
+    "save": "Save", "cancel": "Cancel", "delete": "Delete",
+    "edit": "Edit", "create": "Create", "loading": "Loading...",
+    "search": "Search", "filter": "Filter", "export": "Export",
+    "yes": "Yes", "no": "No"
+  },
+  "simulator": {
+    "localIndicator": "LOCAL SIMULATION — Not connected to Telegram",
+    "placeholder": "Type a message...", "send": "Send",
+    "promoPrompt": "Enter promo code"
+  }
+}

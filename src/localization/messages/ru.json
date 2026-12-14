@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "bots": "Мои боты", "catalog": "Каталог", "orders": "Заказы",
+    "promotions": "Промо", "templates": "Шаблоны",
+    "analytics": "Аналитика", "settings": "Настройки",
+    "help": "Помощь", "login": "Вход", "register": "Регистрация",
+    "logout": "Выход"
+  },
+  "bot": {
+    "status": { "draft": "Черновик", "ready_for_testing": "Готов к локальному тесту", "archived": "Архивирован" },
+    "new": "Новый бот", "name": "Имя бота", "description": "Описание",
+    "language": "Основной язык", "currency": "Валюта"
+  },
+  "order": {
+    "status": {
+      "new": "Новый", "confirmed": "Подтверждён", "preparing": "Готовится",
+      "ready": "Готов", "out_for_delivery": "В доставке",
+      "completed": "Завершён", "cancelled": "Отменён"
+    },
+    "total": "Итого", "subtotal": "Подытог", "discount": "Скидка",
+    "delivery": "Доставка", "create": "Создать заказ"
+  },
+  "common": {
+    "save": "Сохранить", "cancel": "Отмена", "delete": "Удалить",
+    "edit": "Редактировать", "create": "Создать", "loading": "Загрузка...",
+    "search": "Поиск", "filter": "Фильтр", "export": "Экспорт",
+    "yes": "Да", "no": "Нет"
+  },
+  "simulator": {
+    "localIndicator": "ЛОКАЛЬНАЯ СИМУЛЯЦИЯ — Не подключено к Telegram",
+    "placeholder": "Введите сообщение...", "send": "Отправить",
+    "promoPrompt": "Введите промокод"
+  }
+}

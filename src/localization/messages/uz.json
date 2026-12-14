@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "bots": "Botlarim", "catalog": "Katalog", "orders": "Buyurtmalar",
+    "promotions": "Promo", "templates": "Shablonlar",
+    "analytics": "Analitika", "settings": "Sozlamalar",
+    "help": "Yordam", "login": "Kirish", "register": "Ro'yxatdan o'tish",
+    "logout": "Chiqish"
+  },
+  "bot": {
+    "status": { "draft": "Qoralama", "ready_for_testing": "Testga tayyor", "archived": "Arxivlangan" },
+    "new": "Yangi bot", "name": "Bot nomi", "description": "Tavsif",
+    "language": "Asosiy til", "currency": "Valyuta"
+  },
+  "order": {
+    "status": {
+      "new": "Yangi", "confirmed": "Tasdiqlangan", "preparing": "Tayyorlanmoqda",
+      "ready": "Tayyor", "out_for_delivery": "Yetkazilmoqda",
+      "completed": "Yakunlangan", "cancelled": "Bekor qilingan"
+    },
+    "total": "Jami", "subtotal": "Oraliq jami", "discount": "Chegirma",
+    "delivery": "Yetkazish", "create": "Buyurtma yaratish"
+  },
+  "common": {
+    "save": "Saqlash", "cancel": "Bekor qilish", "delete": "O'chirish",
+    "edit": "Tahrirlash", "create": "Yaratish", "loading": "Yuklanmoqda...",
+    "search": "Qidirish", "filter": "Filtr", "export": "Eksport",
+    "yes": "Ha", "no": "Yo'q"
+  },
+  "simulator": {
+    "localIndicator": "MAHALLIY SIMULYATSIYA — Telegram bilan bog'lanmagan",
+    "placeholder": "Xabar yozing...", "send": "Yuborish",
+    "promoPrompt": "Promo kodni kiriting"
+  }
+}
